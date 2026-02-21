@@ -1,0 +1,7 @@
+{
+  "name": "Remix: Ramadan Calendar 2026",
+  "description": "Ramadan calendar and prayer times based on your location.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
